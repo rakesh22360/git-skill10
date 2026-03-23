@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+}
+
+.student-paper {
+  width: min(980px, 100%);
+  padding: clamp(1.2rem, 1.8vw, 2rem);
+  border: 1px solid #d8e4ee;
+  animation: rise-in 520ms ease-out both;
+}
+
+.title-band {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.table-shell {
+  border-color: #d9e6f0;
+}
+
+.student-row {
+  animation: row-slide 420ms ease both;
+}
+
+.empty-state {
+  padding: 2.25rem;
+  text-align: center;
+  border-style: dashed;
+  border-width: 2px;
+  border-color: #b9cedd;
+  background: #fafdff;
+}
+
+@keyframes rise-in {
+  from {
+    transform: translateY(16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes row-slide {
+  from {
+    transform: translateX(14px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
